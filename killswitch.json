@@ -1,6 +1,6 @@
 {
-  "all_apps": {
-    "enabled": false
+  "johan_GIS_and_files": {
+    "enabled": true
   },
   "Carlos_Prime_v0_0": {
     "enabled": true
@@ -21,7 +21,7 @@
     "enabled": false
   },
     "Carlos_GIS_Uploader_v1_4": {
-    "enabled": true
+    "enabled": false
   },
     "Carlos_GIS_Uploader_v1_5": {
     "enabled": true
