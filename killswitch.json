@@ -24,6 +24,9 @@
     "enabled": false
   },
     "Carlos_GIS_Uploader_v1_5": {
+    "enabled": false
+  },
+  "Carlos_GIS_Uploader_vX_X": {
     "enabled": true
   }
 }
